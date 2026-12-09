@@ -1,5 +1,7 @@
 # WebGL Water: palm pool remix
 
+**Live: https://utku-helvaci.github.io/webgl_water_2/**
+
 A remix of Evan Wallace's [WebGL Water](https://madebyevan.com/webgl-water/)
 ([source](https://github.com/evanw/webgl-water), MIT). It keeps the ray-traced
 pool, the heightfield water and the caustics. It adds:
@@ -11,7 +13,7 @@ pool, the heightfield water and the caustics. It adds:
   sway in the wind, cast shadows on the sand, the pool floor and the stickers,
   and are reflected in the water.
 
-## Running it
+## Running it locally
 
 The textures are read back from images, so browsers only allow this over
 http, not when you open `index.html` straight from disk:
@@ -84,3 +86,8 @@ Each sticker floats upright like a buoy:
 | `island.js` | Sand island terrain |
 | `lightgl.js`, `cubemap.js`, `OES_texture_float_linear-polyfill.js` | From the original. lightgl has two small patches, marked "palm-pool remix" |
 | `tiles.jpg`, `xneg.jpg`, `xpos.jpg`, `ypos.jpg`, `zneg.jpg`, `zpos.jpg` | Original textures (tile texture by zooboing on Flickr) |
+
+## License
+
+The code is MIT licensed (see `LICENSE`), like the original by Evan Wallace.
+The images belong to their respective owners.
